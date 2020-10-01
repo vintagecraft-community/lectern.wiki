@@ -1,0 +1,3 @@
+# Vintagecraft Wiki
+
+- [[Shops]]
